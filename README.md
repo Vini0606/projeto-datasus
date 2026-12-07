@@ -28,6 +28,7 @@ Em 4,9 milhões de registros do SIA/SUS, de janeiro de 2024 a janeiro de 2026, *
 - O rótulo "Município" foi carregado como se fosse um subgrupo de procedimento.
 - A auditoria apontou risco de duplicidade de carga, ainda não medido.
 - Os notebooks de séries temporais e de modelos lineares ainda não foram desenvolvidos.
+- O arquivo `database/schema.sql` e o `Makefile` estão vazios: a tabela é criada pelo próprio carregador, com SQLAlchemy.
 
 ## Como rodar
 
@@ -50,7 +51,6 @@ streamlit run src/dashboard/app.py     # abre o dashboard
 ## Estrutura
 
 ```
-database/         esquema do banco
 docs/reports/     relatório em LaTeX
 notebooks/        qualidade, análise univariada, bivariada e multivariada
 src/crawler/      coleta no Tabnet com Playwright
